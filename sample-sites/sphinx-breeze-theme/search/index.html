@@ -9,7 +9,7 @@
       ? (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light")
       : m;
   })();
-  </script><link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=8e8a900e" /><link rel="stylesheet" type="text/css" href="../_static/styles/breeze.css?v=7c62c100" /><script defer="defer" src="../_static/scripts/breeze.js?v=dac9f8c6"></script><script defer src="../_static/searchtools.js"></script>
+  </script><link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=8e8a900e" /><link rel="stylesheet" type="text/css" href="../_static/styles/breeze.css?v=45d0a3a4" /><script defer="defer" src="../_static/scripts/breeze.js?v=53ff18f5"></script><script defer src="../_static/searchtools.js"></script>
   <script defer src="../_static/language_data.js"></script>
   <script defer src="../searchindex.js"></script>
   <meta name="robots" content="noindex" /></head>
@@ -59,6 +59,7 @@
   </svg>
 </label><div id="docsearch" class="bz-search-button">
   <a
+    class="bz-search-trigger"
     href="#q"
     aria-label="Search the docs"
     data-tooltip="Search the docs"
@@ -134,7 +135,12 @@
 </nav>
   
 
-</aside><main id="bz-main-content">
+</aside><script data-cfasync="false">(function(){
+  const s = document.querySelector(".bz-sidebar-primary");
+  const y = sessionStorage.getItem("breeze-sidebar-scroll");
+  if (s && y) s.scrollTop = +y;
+})();
+</script><main id="bz-main-content">
   <h1 id="search-documentation">Search</h1>
   <noscript>
     <div class="admonition warning">
