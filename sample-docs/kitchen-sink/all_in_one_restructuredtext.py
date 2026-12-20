@@ -180,6 +180,25 @@ class AllInOne:
     async def my_async_method(self, my_param: ParameterT = "default_value") -> ReturnT:
         """An :py:keyword:`async` method.
 
+        Use an asynchronous context manager to close an asynchronous generator
+        after iterating over it:
+
+        .. code-block:: python
+
+            import asyncio
+            from contextlib import aclosing
+
+            async def messages():
+                yield "hello"
+                yield "world"
+
+            async def main():
+                async with aclosing(messages()) as stream:
+                    async for message in stream:
+                        print(message)
+
+            asyncio.run(main())
+
         Text at end of docstring.
         """
         self.my_var: ReturnT = "return_value"
