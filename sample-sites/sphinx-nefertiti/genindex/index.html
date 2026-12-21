@@ -23,12 +23,16 @@
           <link rel="stylesheet" type="text/css" href="../_static/pygments-dark.css?v=31d0ecc6" /><!-- add (1) -->
           <link rel="stylesheet" type="text/css" href="../_static/pygments-light.css?v=970f37b1" /><!-- add (1) -->
           <link rel="stylesheet" type="text/css" href="../_static/bootstrap-icons.min.css?v=44730005" /><!-- add (1) -->
-          <link rel="stylesheet" type="text/css" href="../_static/sphinx-nefertiti-default.min.css?v=af73fa67" /><!-- add (1) -->
+          <link rel="stylesheet" type="text/css" href="../_static/sphinx-nefertiti-default.min.css?v=f848fd30" /><!-- add (1) -->
         <link rel="index" title="Index" href="#" />
         <link rel="search" title="Search" href="../search/" />
         <link rel="top" title="Nefertiti Sample Site" href="#" />
     <style>
       :root {
+        --sidebar-min-width: 300px;
+        --content-min-width: 570px;
+        --content-max-width: 780px;
+        --toc-min-width: 190px;
         --nftt-body-font-family: "Nunito", var(--nftt-font-sans-serif) !important;
         --nftt-font-monospace: "Ubuntu Sans Mono", var(--nftt-font-family-monospace) !important;
         --nftt-project-name-font: var(--nftt-body-font-family);
@@ -214,17 +218,24 @@
           </div>
         </aside>
         <article id="content" class="nftt-content" role="main">
-          <div><div class="d-flex flex-row justify-content-between">
+          <content-resize-handle>
+            <div class="vert-line"></div>
+          </content-resize-handle>
+          <div class="resizable-area"></div>
+          <div id="doc-body"><div class="d-flex flex-row lh-lg justify-content-between align-items-center" id="DocTopNav">
   <nav aria-label="breadcrumb">
     <ol class="breadcrumb">
       <li class="breadcrumb-item"><a href="../">Start</a></li>
       <li class="breadcrumb-item active" aria-current="page">Index</li>
     </ol>
   </nav>
-  
-    <div class="fs085">
+  <div class="fs085 d-flex align-items-center gap-1">
+    <div class="d-none d-flex align-items-center me-2">
+      <span id="resizedWidth" class="badge text-bg-primary"></span>
+      <a class="ms-1 me-2" id="resetResizedWidth" href="#"><i class="bi bi-arrow-clockwise"></i></a>
+      <div class="ms-2 vr"></div>
     </div>
-  
+  </div>
 </div>
             
     <h1 id="index">Index</h1>
@@ -767,7 +778,7 @@
         </article>
         <aside class="nftt-toc">
           
-          <div class="my-sm-1 my-lg-0 ps-xl-3 text-muted">
+          <div class="my-sm-1 my-lg-0 ps-xl-5 text-muted">
             <button class="btn btn-link p-lg-0 mb-2 mb-lg-0 text-decoration-none nftt-toc-toggle d-lg-none" type="button" data-bs-toggle="collapse" data-bs-target="#tocContents" aria-expanded="false" aria-controls="tocContents"
             >On this page <i class="ms-2 bi bi-chevron-expand"></i></button>
             <div class="title d-none d-lg-block">
@@ -803,7 +814,7 @@
           </ul>
         
         <div class="built-with pt-2">
-          Built with <a href="http://sphinx-doc.org">Sphinx 9.2.0</a> and <a href="https://github.com/danirus/sphinx-nefertiti">Nefertiti 0.9.11</a>
+          Built with <a href="http://sphinx-doc.org">Sphinx 9.2.0</a> and <a href="https://github.com/danirus/sphinx-nefertiti">Nefertiti 0.10.0</a>
         </div>
       </div>
     </div>
@@ -830,7 +841,7 @@
     <script src="../_static/doctools.js?v=fd6eb6e6"></script>
     <script src="../_static/sphinx_highlight.js?v=6ffebe34"></script>
     <script src="../_static/docs-versions.js?v=08b0cbfb"></script>
-    <script src="../_static/sphinx-nefertiti.min.js?v=434d3d25"></script>
-    <script src="../_static/bootstrap.bundle.min.js?v=c066362f"></script>
+    <script src="../_static/sphinx-nefertiti.min.js?v=64d18572"></script>
+    <script src="../_static/bootstrap.bundle.min.js?v=b5709dc4"></script>
   </body>
 </html>
